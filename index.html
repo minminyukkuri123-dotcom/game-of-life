@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conway's Game of Life</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>Game of Life</h1>
+                <p>Interactive Editor</p>
+            </div>
+
+            <div class="pattern-section">
+                <h2>Patterns</h2>
+                <div id="pattern-list" class="pattern-list">
+                    <!-- Patterns will be injected here by JS -->
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <canvas id="game-canvas"></canvas>
+
+            <div class="controls-overlay">
+                <div class="control-group">
+                    <button id="btn-play" class="icon-btn" title="Play/Pause">
+                        <span class="icon">▶</span>
+                    </button>
+                    <button id="btn-step" class="icon-btn" title="Step">
+                        <span class="icon">⏭</span>
+                    </button>
+                    <button id="btn-reset" class="icon-btn" title="Reset">
+                        <span class="icon">↺</span>
+                    </button>
+                    <button id="btn-clear" class="icon-btn" title="Clear">
+                        <span class="icon">🗑</span>
+                    </button>
+                    <button id="btn-random" class="icon-btn" title="Random (R)">
+                        <span class="icon">🎲</span>
+                    </button>
+                    <button id="btn-pan" class="icon-btn" title="Pan Tool (H)">
+                        <span class="icon">✋</span>
+                    </button>
+                </div>
+
+                <div class="control-group">
+                    <label for="speed-slider">Speed</label>
+                    <input type="range" id="speed-slider" min="1" max="100" value="30">
+                </div>
+
+                <div class="control-group">
+                    <div id="generation-counter">Gen: 0</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
